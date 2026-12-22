@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Midnight Glitch · Winter Stadium</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/tower.png" as="image">
+</head>
+<body>
+  <div id="world">
+    <div id="tower" aria-hidden="true">
+      <div class="dial">
+        <i class="hand hour"></i>
+        <i class="hand minute"></i>
+        <i class="hand second"></i>
+      </div>
+    </div>
+  </div>
+  <audio id="fireworks" preload="auto" src="assets/fireworks.mp3"></audio>
+  <canvas id="weather" aria-hidden="true"></canvas>
+  <header>
+    <div id="nav"></div>
+    <div class="tools">
+      <button id="sound" class="icon" aria-label="Mute" title="Mute"></button>
+      <button id="screen" class="icon" aria-label="Full screen" title="Full screen"></button>
+    </div>
+  </header>
+  <main id="stage"></main>
+  <footer>@speaky_swan</footer>
+  <dialog id="journal"></dialog>
+  <script src="case.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
